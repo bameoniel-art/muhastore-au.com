@@ -44,3 +44,11 @@ next-env.d.ts
 # runtime data (orders, messages, pending reviews)
 /var
 .env*.local
+
+# OpenNext
+.open-next
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
