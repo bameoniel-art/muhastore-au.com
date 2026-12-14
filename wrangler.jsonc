@@ -1,4 +1,7 @@
 {
+"vars": {
+  "NEXT_PUBLIC_SITE_URL": "https://muhastore-au.com"
+}
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "muhastore-au-com",
   "main": ".open-next/worker.js",
