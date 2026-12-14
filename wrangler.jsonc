@@ -1,12 +1,12 @@
 {
-"vars": {
-  "NEXT_PUBLIC_SITE_URL": "https://muhastore-au.com"
-}
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "muhastore-au-com",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-08",
   "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "NEXT_PUBLIC_SITE_URL": "https://muhastore-au.com"
+  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS"
@@ -18,3 +18,4 @@
     }
   ]
 }
+
