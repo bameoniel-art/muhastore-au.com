@@ -1,4 +1,4 @@
-const PHONE = '12532555528'; // international format, digits only
+const PHONE = '61489996693'; // international format, digits only
 const HREF = `https://wa.me/${PHONE}`;
 
 /** Floating WhatsApp chat link; sits above the mobile tab bar / product buy bar. */
